@@ -70,6 +70,7 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 ## Tools
 * [Website Evidence Collector (WEC)](https://www.edps.europa.eu/edps-inspection-software_en) - EDPS Inspection Software.
 * [consentprobe](https://github.com/Elijas121/consentprobe) - CLI and GitHub Action that tests whether a website stops tracking after the visitor rejects cookies.
+* [eaa-wcag-action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency MIT GitHub Action and CLI for automated Google Consent Mode v2, pre-consent tracking, WCAG 2.2 AA, and EU AI Act Art. 50 checks with SARIF 2.1.0 output.
 * [Data protection around the world](https://www.cnil.fr/en/data-protection-around-the-world) - (CNIL) Map of the level of data protection in each country. 
 * [Data Protection Laws of the world](https://www.dlapiperdataprotection.com/) - (DLA Piper) Compare data protection laws around the world.
 * [Comparison of Consent Management Platforms](https://github.com/JermainKroot/best-consent-management-platforms) - Hands-on comparison of 9 platforms.
