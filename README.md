@@ -74,6 +74,7 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 * [Data Protection Laws of the world](https://www.dlapiperdataprotection.com/) - (DLA Piper) Compare data protection laws around the world.
 * [Comparison of Consent Management Platforms](https://github.com/JermainKroot/best-consent-management-platforms) - Hands-on comparison of 9 platforms.
 * [disclosedby](https://disclosedby.com) - Dated record of the subprocessor lists software companies publish under art. 28, with what changed and when; open JSON, Markdown and an MCP server.
+* [PDF Redaction & Metadata Leak Checker](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed browser tool and CLI that audits PDFs offline (zero uploads) before DSAR or public disclosure to verify black-box redactions do not leak underlying personal data text or residual document metadata.
 
 ## Data Protection Authorities (art. 51 -59)
 * [European Data Protection Board](https://edpb.europa.eu/) - EDPB.
