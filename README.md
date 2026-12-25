@@ -33,6 +33,7 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 * [Factsheets](https://edps.europa.eu/data-protection/our-work/our-work-by-type/factsheets_en) - Factsheets from EU Data Protection Supervisor.
   
 ## Rights of the data subject (art. 12 - 23)
+* [Data Request Letter Generator (We The Purple)](https://wethepurple.org/data-request-letter) - Free in-browser generator for GDPR Article 15 access and Article 17 erasure letters, citing the correct article and statutory deadline.
 * [Open source privacy notice template (Juro)](https://github.com/juro-privacy/free-privacy-notice)
 
 ## Privacy by Design - Guides for developers (art. 25)
