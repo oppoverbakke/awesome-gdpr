@@ -79,6 +79,8 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 * [European Data Protection Board](https://edpb.europa.eu/) - EDPB.
 * [European Data Protection Supervisor](https://edps.europa.eu/) - EDPS.
 * [European Union Agency for Network and Information Security (ENISA)](https://www.enisa.europa.eu/topics/data-protection) - ENISA.
+* [Spanish Data Protection Authority (AEPD)](https://www.aepd.es/guias/adecuacion-rgpd-ia.pdf) - Official AEPD guidance on adapting AI processing to the GDPR.
+* [Spain: Organic Law 3/2018 (LOPDGDD)](https://www.boe.es/eli/es/lo/2018/12/05/3/con) - Consolidated BOE text adapting Spanish law to the GDPR and guaranteeing digital rights.
 * [List of Data Protection Authorities](https://pdpecho.com/the-list/)
   
 ## Organisations / Projects
