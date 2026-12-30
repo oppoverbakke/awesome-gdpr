@@ -110,6 +110,7 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 * [Analytics without cookies](https://www.gocookieless.com/)
 * [European web analytics services](https://european-alternatives.eu/category/web-analytics-services)
 * [EU Alternatives](https://dasprive.be/eu-alternatives/)
+* [EU Alts](https://eualts.eu) - Directory of European software that shows, with sources, which company runs each product, who owns it and where customer data is hosted.
 
 ## License
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
